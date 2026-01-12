@@ -1,0 +1,16 @@
+PODS:
+  - LTVideoCompressor (0.1.0)
+
+DEPENDENCIES:
+  - LTVideoCompressor (from `../`)
+
+EXTERNAL SOURCES:
+  LTVideoCompressor:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  LTVideoCompressor: 82d1d17f2f38394199d9a9a987cd9eb83133555c
+
+PODFILE CHECKSUM: 8312bdee339c42852712e24af7eef1d3ebb068fc
+
+COCOAPODS: 1.16.2

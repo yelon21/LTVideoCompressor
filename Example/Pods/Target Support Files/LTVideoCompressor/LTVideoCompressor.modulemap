@@ -1,0 +1,6 @@
+framework module LTVideoCompressor {
+  umbrella header "LTVideoCompressor-umbrella.h"
+
+  export *
+  module * { export * }
+}

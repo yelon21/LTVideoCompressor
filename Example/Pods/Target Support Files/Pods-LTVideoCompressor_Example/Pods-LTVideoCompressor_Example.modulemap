@@ -1,0 +1,6 @@
+framework module Pods_LTVideoCompressor_Example {
+  umbrella header "Pods-LTVideoCompressor_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

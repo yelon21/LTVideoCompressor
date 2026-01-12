@@ -1,0 +1,819 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0053877B23555A512B5EA35994303F42 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		0191DA4D299F7F0D0FDCDED04B3169E6 /* Pods-LTVideoCompressor_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D45507CC7210DEC22EAAF45BBE20D8F /* Pods-LTVideoCompressor_Tests-dummy.m */; };
+		2CC888DAF60528B57353E3487136DD14 /* LTVideoCompressor-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 28682F9B432DF2E0D1D1D55853D961EB /* LTVideoCompressor-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		393BBDD5B33A8D1D96070146B98CE354 /* LTCompressionVideoInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 68FB63F57CB3526A6D3E5681F4CA167F /* LTCompressionVideoInfo.m */; };
+		4407A476CDDC45F6D473ED40A61B5180 /* Pods-LTVideoCompressor_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C9A1F720F739734AD197C1D8B2AB38D /* Pods-LTVideoCompressor_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E99D3E08E8ABF0534B85D3C7E017BD5 /* LTAudioInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 28C190DE23BFA54F8D3485A5FBBB42E2 /* LTAudioInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5B6005C7DA40001834322855B1A4D3CD /* LTVideoCompressor.h in Headers */ = {isa = PBXBuildFile; fileRef = 57738A53945E8C24526F57F44D9DDCF1 /* LTVideoCompressor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		74D17FCADE5ACFB024E77B457ABF7977 /* Pods-LTVideoCompressor_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 869A4715E20DFF719A607416CACDBABD /* Pods-LTVideoCompressor_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		77DE5632E504D2A88779705C08ED6D21 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		7F35C14DEB0E7316680C1E7613C0C489 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		A2D0AD47F180BC2E48ADA78290FFE9D2 /* LTCompressionVideoInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 0246EDE1DDB05F52B5F26D9EA28ACADF /* LTCompressionVideoInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C1D61C96A7F4AB22770E5F72623D42D5 /* LTVideoInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = F2792AE73F8F6FC81B27CA83F5198422 /* LTVideoInfo.m */; };
+		C5CBC14BA10F69B7DC7FEC40E7E4F0B6 /* LTAudioInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 21BBA7675D922648094C9BB5F4C618B1 /* LTAudioInfo.m */; };
+		DD47D9F9C34118278A4F8016C682E5C4 /* LTVideoCompressor.m in Sources */ = {isa = PBXBuildFile; fileRef = B60C62E7261BFB2BFC9523DB8099FB7D /* LTVideoCompressor.m */; };
+		EB1232F07C6725A95B271C1B40E47C03 /* Pods-LTVideoCompressor_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D25BC3A31236D44E41BB9B27A694C2E5 /* Pods-LTVideoCompressor_Example-dummy.m */; };
+		EF9F45F3616F48EE9F3DBCE2CFC20CDA /* LTVideoInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 9E2581021F211C402D139493328345CE /* LTVideoInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FD479378232F42BD65F9B0293D4E906C /* LTVideoCompressor-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 7BB3761251ABB7B873F301F5FE60E2DF /* LTVideoCompressor-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0D0611E851FA1B9135911DEEB3F23038 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 155931DE49555AA381FD1912DE8EAB40;
+			remoteInfo = LTVideoCompressor;
+		};
+		B7EC9C8848FEE9CF481C432E44E29628 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39F794BE44513360518C7BDEFABF7574;
+			remoteInfo = "Pods-LTVideoCompressor_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0246EDE1DDB05F52B5F26D9EA28ACADF /* LTCompressionVideoInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LTCompressionVideoInfo.h; path = LTVideoCompressor/Classes/LTCompressionVideoInfo.h; sourceTree = "<group>"; };
+		120A78B11D24763EBAB7895E380DAFA5 /* Pods-LTVideoCompressor_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LTVideoCompressor_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		15D76EC1D6277C48BB7C267BB3EF663C /* Pods-LTVideoCompressor_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LTVideoCompressor_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		15FEB17915DC7B3CB605BE5566383FB0 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		19636FE54477548EEAD7EBF4047EC542 /* LTVideoCompressor.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = LTVideoCompressor.release.xcconfig; sourceTree = "<group>"; };
+		21BBA7675D922648094C9BB5F4C618B1 /* LTAudioInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LTAudioInfo.m; path = LTVideoCompressor/Classes/LTAudioInfo.m; sourceTree = "<group>"; };
+		28682F9B432DF2E0D1D1D55853D961EB /* LTVideoCompressor-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "LTVideoCompressor-umbrella.h"; sourceTree = "<group>"; };
+		28C190DE23BFA54F8D3485A5FBBB42E2 /* LTAudioInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LTAudioInfo.h; path = LTVideoCompressor/Classes/LTAudioInfo.h; sourceTree = "<group>"; };
+		2AAF747C8F293F5F1DD3A75602AE437A /* Pods-LTVideoCompressor_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-LTVideoCompressor_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		3172823E75AFB0BD8D666B5402DC0CDA /* LTVideoCompressor.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = LTVideoCompressor.debug.xcconfig; sourceTree = "<group>"; };
+		3791B6C40BC8DB128E11BED52AE5ACDB /* Pods-LTVideoCompressor_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-LTVideoCompressor_Tests.modulemap"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4D45507CC7210DEC22EAAF45BBE20D8F /* Pods-LTVideoCompressor_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-LTVideoCompressor_Tests-dummy.m"; sourceTree = "<group>"; };
+		511B2CD569D1D62622070268348F5852 /* LTVideoCompressor.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = LTVideoCompressor.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		51D52A474C833483355EBBFEF00FE02A /* Pods-LTVideoCompressor_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-LTVideoCompressor_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		57738A53945E8C24526F57F44D9DDCF1 /* LTVideoCompressor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LTVideoCompressor.h; path = LTVideoCompressor/Classes/LTVideoCompressor.h; sourceTree = "<group>"; };
+		59DB679469ED462770D210495AE892AC /* Pods-LTVideoCompressor_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LTVideoCompressor_Example.release.xcconfig"; sourceTree = "<group>"; };
+		68FB63F57CB3526A6D3E5681F4CA167F /* LTCompressionVideoInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LTCompressionVideoInfo.m; path = LTVideoCompressor/Classes/LTCompressionVideoInfo.m; sourceTree = "<group>"; };
+		6C9A1F720F739734AD197C1D8B2AB38D /* Pods-LTVideoCompressor_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-LTVideoCompressor_Example-umbrella.h"; sourceTree = "<group>"; };
+		778335A41035A72348DFAFC9B2FA12E7 /* LTVideoCompressor.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = LTVideoCompressor.modulemap; sourceTree = "<group>"; };
+		7BB3761251ABB7B873F301F5FE60E2DF /* LTVideoCompressor-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "LTVideoCompressor-dummy.m"; sourceTree = "<group>"; };
+		869A4715E20DFF719A607416CACDBABD /* Pods-LTVideoCompressor_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-LTVideoCompressor_Tests-umbrella.h"; sourceTree = "<group>"; };
+		8B4D15EEB88E656D889D15A70270D424 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		8C0F750E4D72D15983F531174718A35C /* Pods-LTVideoCompressor_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LTVideoCompressor_Example-Info.plist"; sourceTree = "<group>"; };
+		92AA5989FB5FBBA74D696BDAD1E12ED0 /* Pods-LTVideoCompressor_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LTVideoCompressor_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E2581021F211C402D139493328345CE /* LTVideoInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LTVideoInfo.h; path = LTVideoCompressor/Classes/LTVideoInfo.h; sourceTree = "<group>"; };
+		A16919928C2B273C447BE1B1F3CCD944 /* Pods_LTVideoCompressor_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LTVideoCompressor_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A215EA6945F6D7CC6F089900AA36A98F /* LTVideoCompressor-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "LTVideoCompressor-prefix.pch"; sourceTree = "<group>"; };
+		B60C62E7261BFB2BFC9523DB8099FB7D /* LTVideoCompressor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LTVideoCompressor.m; path = LTVideoCompressor/Classes/LTVideoCompressor.m; sourceTree = "<group>"; };
+		C8EB136028F767E02F10A93082AF990F /* Pods-LTVideoCompressor_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LTVideoCompressor_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		C8F1309B7ED3C023D8BD042C47A0DBFA /* LTVideoCompressor.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = LTVideoCompressor.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D25BC3A31236D44E41BB9B27A694C2E5 /* Pods-LTVideoCompressor_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-LTVideoCompressor_Example-dummy.m"; sourceTree = "<group>"; };
+		DAC4130C89C87F6F8E42D3D0D6297A0D /* Pods-LTVideoCompressor_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-LTVideoCompressor_Example-frameworks.sh"; sourceTree = "<group>"; };
+		E755686FE0F046A58BF7581BD0A79A70 /* Pods-LTVideoCompressor_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LTVideoCompressor_Tests-Info.plist"; sourceTree = "<group>"; };
+		EBFFBB00CA1D24A724D0938BE480798B /* Pods_LTVideoCompressor_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LTVideoCompressor_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED24F6B5620BF85F6940C0005DDE397C /* Pods-LTVideoCompressor_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LTVideoCompressor_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		F2792AE73F8F6FC81B27CA83F5198422 /* LTVideoInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LTVideoInfo.m; path = LTVideoCompressor/Classes/LTVideoInfo.m; sourceTree = "<group>"; };
+		F8A0DF19447FE112921E0659196B38FE /* Pods-LTVideoCompressor_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-LTVideoCompressor_Example.modulemap"; sourceTree = "<group>"; };
+		FE6A0D7D6F1C8DBC97F1D3DC9D9881BE /* LTVideoCompressor-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "LTVideoCompressor-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B860017F3E814912ACC0CDDEB3C63CE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F35C14DEB0E7316680C1E7613C0C489 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50E4DFFAD0E9A67D948BB77E2BE3D505 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0053877B23555A512B5EA35994303F42 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		941CBFF67F68CF99B569D4F78BBE3C32 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77DE5632E504D2A88779705C08ED6D21 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		27DEB31A01A54B1F2484993D6F292B67 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7AA17C1487DE97B8A2C83C4A408578F8 /* Pods-LTVideoCompressor_Example */,
+				AF61E294F66C28C1CA59A0932C28473A /* Pods-LTVideoCompressor_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		29BA46F662F8A42DAF25B2E3F7D479DA /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				15FEB17915DC7B3CB605BE5566383FB0 /* LICENSE */,
+				511B2CD569D1D62622070268348F5852 /* LTVideoCompressor.podspec */,
+				8B4D15EEB88E656D889D15A70270D424 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		2A032793D59C02D33F112B0E4DCA81BC /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E78E29B71673ED9F0D717C038175556C /* LTVideoCompressor */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7AA17C1487DE97B8A2C83C4A408578F8 /* Pods-LTVideoCompressor_Example */ = {
+			isa = PBXGroup;
+			children = (
+				F8A0DF19447FE112921E0659196B38FE /* Pods-LTVideoCompressor_Example.modulemap */,
+				51D52A474C833483355EBBFEF00FE02A /* Pods-LTVideoCompressor_Example-acknowledgements.markdown */,
+				92AA5989FB5FBBA74D696BDAD1E12ED0 /* Pods-LTVideoCompressor_Example-acknowledgements.plist */,
+				D25BC3A31236D44E41BB9B27A694C2E5 /* Pods-LTVideoCompressor_Example-dummy.m */,
+				DAC4130C89C87F6F8E42D3D0D6297A0D /* Pods-LTVideoCompressor_Example-frameworks.sh */,
+				8C0F750E4D72D15983F531174718A35C /* Pods-LTVideoCompressor_Example-Info.plist */,
+				6C9A1F720F739734AD197C1D8B2AB38D /* Pods-LTVideoCompressor_Example-umbrella.h */,
+				120A78B11D24763EBAB7895E380DAFA5 /* Pods-LTVideoCompressor_Example.debug.xcconfig */,
+				59DB679469ED462770D210495AE892AC /* Pods-LTVideoCompressor_Example.release.xcconfig */,
+			);
+			name = "Pods-LTVideoCompressor_Example";
+			path = "Target Support Files/Pods-LTVideoCompressor_Example";
+			sourceTree = "<group>";
+		};
+		AF61E294F66C28C1CA59A0932C28473A /* Pods-LTVideoCompressor_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				3791B6C40BC8DB128E11BED52AE5ACDB /* Pods-LTVideoCompressor_Tests.modulemap */,
+				2AAF747C8F293F5F1DD3A75602AE437A /* Pods-LTVideoCompressor_Tests-acknowledgements.markdown */,
+				15D76EC1D6277C48BB7C267BB3EF663C /* Pods-LTVideoCompressor_Tests-acknowledgements.plist */,
+				4D45507CC7210DEC22EAAF45BBE20D8F /* Pods-LTVideoCompressor_Tests-dummy.m */,
+				E755686FE0F046A58BF7581BD0A79A70 /* Pods-LTVideoCompressor_Tests-Info.plist */,
+				869A4715E20DFF719A607416CACDBABD /* Pods-LTVideoCompressor_Tests-umbrella.h */,
+				ED24F6B5620BF85F6940C0005DDE397C /* Pods-LTVideoCompressor_Tests.debug.xcconfig */,
+				C8EB136028F767E02F10A93082AF990F /* Pods-LTVideoCompressor_Tests.release.xcconfig */,
+			);
+			name = "Pods-LTVideoCompressor_Tests";
+			path = "Target Support Files/Pods-LTVideoCompressor_Tests";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				2A032793D59C02D33F112B0E4DCA81BC /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				F9F94002E1E3E4F687F598D91209B17F /* Products */,
+				27DEB31A01A54B1F2484993D6F292B67 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E78E29B71673ED9F0D717C038175556C /* LTVideoCompressor */ = {
+			isa = PBXGroup;
+			children = (
+				28C190DE23BFA54F8D3485A5FBBB42E2 /* LTAudioInfo.h */,
+				21BBA7675D922648094C9BB5F4C618B1 /* LTAudioInfo.m */,
+				0246EDE1DDB05F52B5F26D9EA28ACADF /* LTCompressionVideoInfo.h */,
+				68FB63F57CB3526A6D3E5681F4CA167F /* LTCompressionVideoInfo.m */,
+				57738A53945E8C24526F57F44D9DDCF1 /* LTVideoCompressor.h */,
+				B60C62E7261BFB2BFC9523DB8099FB7D /* LTVideoCompressor.m */,
+				9E2581021F211C402D139493328345CE /* LTVideoInfo.h */,
+				F2792AE73F8F6FC81B27CA83F5198422 /* LTVideoInfo.m */,
+				29BA46F662F8A42DAF25B2E3F7D479DA /* Pod */,
+				EE7E4530EEA499C139E9F98FB158B836 /* Support Files */,
+			);
+			name = LTVideoCompressor;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		EE7E4530EEA499C139E9F98FB158B836 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				778335A41035A72348DFAFC9B2FA12E7 /* LTVideoCompressor.modulemap */,
+				7BB3761251ABB7B873F301F5FE60E2DF /* LTVideoCompressor-dummy.m */,
+				FE6A0D7D6F1C8DBC97F1D3DC9D9881BE /* LTVideoCompressor-Info.plist */,
+				A215EA6945F6D7CC6F089900AA36A98F /* LTVideoCompressor-prefix.pch */,
+				28682F9B432DF2E0D1D1D55853D961EB /* LTVideoCompressor-umbrella.h */,
+				3172823E75AFB0BD8D666B5402DC0CDA /* LTVideoCompressor.debug.xcconfig */,
+				19636FE54477548EEAD7EBF4047EC542 /* LTVideoCompressor.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/LTVideoCompressor";
+			sourceTree = "<group>";
+		};
+		F9F94002E1E3E4F687F598D91209B17F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8F1309B7ED3C023D8BD042C47A0DBFA /* LTVideoCompressor.framework */,
+				A16919928C2B273C447BE1B1F3CCD944 /* Pods_LTVideoCompressor_Example.framework */,
+				EBFFBB00CA1D24A724D0938BE480798B /* Pods_LTVideoCompressor_Tests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		09F7AB6732571FF08E7C20F4C07A392F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4407A476CDDC45F6D473ED40A61B5180 /* Pods-LTVideoCompressor_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5A434E46A3E70D66FD98B61EA4BC3EF /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74D17FCADE5ACFB024E77B457ABF7977 /* Pods-LTVideoCompressor_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F077437BA5CB4E028E7CBDA87129A02F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E99D3E08E8ABF0534B85D3C7E017BD5 /* LTAudioInfo.h in Headers */,
+				A2D0AD47F180BC2E48ADA78290FFE9D2 /* LTCompressionVideoInfo.h in Headers */,
+				5B6005C7DA40001834322855B1A4D3CD /* LTVideoCompressor.h in Headers */,
+				2CC888DAF60528B57353E3487136DD14 /* LTVideoCompressor-umbrella.h in Headers */,
+				EF9F45F3616F48EE9F3DBCE2CFC20CDA /* LTVideoInfo.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		155931DE49555AA381FD1912DE8EAB40 /* LTVideoCompressor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E749A9F9920ADB21FEC41C62178485DE /* Build configuration list for PBXNativeTarget "LTVideoCompressor" */;
+			buildPhases = (
+				F077437BA5CB4E028E7CBDA87129A02F /* Headers */,
+				608BE212208A7FB7A52C0D025076334A /* Sources */,
+				50E4DFFAD0E9A67D948BB77E2BE3D505 /* Frameworks */,
+				383B63E7989A06D9C2FFD30D9B9C37FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LTVideoCompressor;
+			productName = LTVideoCompressor;
+			productReference = C8F1309B7ED3C023D8BD042C47A0DBFA /* LTVideoCompressor.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		39F794BE44513360518C7BDEFABF7574 /* Pods-LTVideoCompressor_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C1D994D1C24169ADACE7130C9D43236 /* Build configuration list for PBXNativeTarget "Pods-LTVideoCompressor_Example" */;
+			buildPhases = (
+				09F7AB6732571FF08E7C20F4C07A392F /* Headers */,
+				845F47DE097FA513BD5FF2FE599739A4 /* Sources */,
+				941CBFF67F68CF99B569D4F78BBE3C32 /* Frameworks */,
+				F45C0CE93C3E60EB695DB56CD4C88D37 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E92B1A2516E039EDE0727275AF8E5221 /* PBXTargetDependency */,
+			);
+			name = "Pods-LTVideoCompressor_Example";
+			productName = Pods_LTVideoCompressor_Example;
+			productReference = A16919928C2B273C447BE1B1F3CCD944 /* Pods_LTVideoCompressor_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		5944B0BAB207E5B64A4A9217A2A8EE00 /* Pods-LTVideoCompressor_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D31788025C8F6B9CB658F95A5E74C6BD /* Build configuration list for PBXNativeTarget "Pods-LTVideoCompressor_Tests" */;
+			buildPhases = (
+				D5A434E46A3E70D66FD98B61EA4BC3EF /* Headers */,
+				B177CD1BB01E156E41F2B96F73DE44A4 /* Sources */,
+				2B860017F3E814912ACC0CDDEB3C63CE /* Frameworks */,
+				EEE467F839D6EC74F5AE346E1783D783 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB12F789E7A474CD07F0F6626E018A6A /* PBXTargetDependency */,
+			);
+			name = "Pods-LTVideoCompressor_Tests";
+			productName = Pods_LTVideoCompressor_Tests;
+			productReference = EBFFBB00CA1D24A724D0938BE480798B /* Pods_LTVideoCompressor_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = F9F94002E1E3E4F687F598D91209B17F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				155931DE49555AA381FD1912DE8EAB40 /* LTVideoCompressor */,
+				39F794BE44513360518C7BDEFABF7574 /* Pods-LTVideoCompressor_Example */,
+				5944B0BAB207E5B64A4A9217A2A8EE00 /* Pods-LTVideoCompressor_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		383B63E7989A06D9C2FFD30D9B9C37FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEE467F839D6EC74F5AE346E1783D783 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F45C0CE93C3E60EB695DB56CD4C88D37 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		608BE212208A7FB7A52C0D025076334A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5CBC14BA10F69B7DC7FEC40E7E4F0B6 /* LTAudioInfo.m in Sources */,
+				393BBDD5B33A8D1D96070146B98CE354 /* LTCompressionVideoInfo.m in Sources */,
+				DD47D9F9C34118278A4F8016C682E5C4 /* LTVideoCompressor.m in Sources */,
+				FD479378232F42BD65F9B0293D4E906C /* LTVideoCompressor-dummy.m in Sources */,
+				C1D61C96A7F4AB22770E5F72623D42D5 /* LTVideoInfo.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		845F47DE097FA513BD5FF2FE599739A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB1232F07C6725A95B271C1B40E47C03 /* Pods-LTVideoCompressor_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B177CD1BB01E156E41F2B96F73DE44A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0191DA4D299F7F0D0FDCDED04B3169E6 /* Pods-LTVideoCompressor_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BB12F789E7A474CD07F0F6626E018A6A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-LTVideoCompressor_Example";
+			target = 39F794BE44513360518C7BDEFABF7574 /* Pods-LTVideoCompressor_Example */;
+			targetProxy = B7EC9C8848FEE9CF481C432E44E29628 /* PBXContainerItemProxy */;
+		};
+		E92B1A2516E039EDE0727275AF8E5221 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = LTVideoCompressor;
+			target = 155931DE49555AA381FD1912DE8EAB40 /* LTVideoCompressor */;
+			targetProxy = 0D0611E851FA1B9135911DEEB3F23038 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4D07D0ED851688173510D71BD6E946D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 120A78B11D24763EBAB7895E380DAFA5 /* Pods-LTVideoCompressor_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LTVideoCompressor_Example/Pods-LTVideoCompressor_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LTVideoCompressor_Example/Pods-LTVideoCompressor_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		623182EFE9735FD32921342886A040AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8EB136028F767E02F10A93082AF990F /* Pods-LTVideoCompressor_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LTVideoCompressor_Tests/Pods-LTVideoCompressor_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LTVideoCompressor_Tests/Pods-LTVideoCompressor_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7386E3F8EBB02C9BC933AB03BE522AB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 59DB679469ED462770D210495AE892AC /* Pods-LTVideoCompressor_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LTVideoCompressor_Example/Pods-LTVideoCompressor_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LTVideoCompressor_Example/Pods-LTVideoCompressor_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		7F34F4D2776807FE00D71BAB496A7220 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3172823E75AFB0BD8D666B5402DC0CDA /* LTVideoCompressor.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/LTVideoCompressor/LTVideoCompressor-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/LTVideoCompressor/LTVideoCompressor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/LTVideoCompressor/LTVideoCompressor.modulemap";
+				PRODUCT_MODULE_NAME = LTVideoCompressor;
+				PRODUCT_NAME = LTVideoCompressor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		FDE56C1120AFB0617AE4F8D221EF287E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ED24F6B5620BF85F6940C0005DDE397C /* Pods-LTVideoCompressor_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LTVideoCompressor_Tests/Pods-LTVideoCompressor_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LTVideoCompressor_Tests/Pods-LTVideoCompressor_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FDFA0E505DF860F42C943A4AF343CD76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 19636FE54477548EEAD7EBF4047EC542 /* LTVideoCompressor.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/LTVideoCompressor/LTVideoCompressor-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/LTVideoCompressor/LTVideoCompressor-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/LTVideoCompressor/LTVideoCompressor.modulemap";
+				PRODUCT_MODULE_NAME = LTVideoCompressor;
+				PRODUCT_NAME = LTVideoCompressor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8C1D994D1C24169ADACE7130C9D43236 /* Build configuration list for PBXNativeTarget "Pods-LTVideoCompressor_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D07D0ED851688173510D71BD6E946D7 /* Debug */,
+				7386E3F8EBB02C9BC933AB03BE522AB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D31788025C8F6B9CB658F95A5E74C6BD /* Build configuration list for PBXNativeTarget "Pods-LTVideoCompressor_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDE56C1120AFB0617AE4F8D221EF287E /* Debug */,
+				623182EFE9735FD32921342886A040AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E749A9F9920ADB21FEC41C62178485DE /* Build configuration list for PBXNativeTarget "LTVideoCompressor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F34F4D2776807FE00D71BAB496A7220 /* Debug */,
+				FDFA0E505DF860F42C943A4AF343CD76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
